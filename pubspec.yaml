@@ -1,0 +1,10 @@
+name: shujaapay_sdk
+description: Dart and Flutter SDK for the ShujaaPay B2B payment API
+version: 1.0.0
+homepage: https://github.com/ShujaaPay/shujaapay-sdk-dart
+
+environment:
+  sdk: '>=2.17.0 <3.0.0'
+
+dependencies:
+  http: ^0.13.0
